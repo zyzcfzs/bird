@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#18375b">
+  <meta name="description" content="Fly the island mail route, slip through the pipes, and scoop up letters in this little pixel-art arcade game.">
+  <title>Puffin Post</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./art.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <canvas id="coast" aria-hidden="true"></canvas>
+  <main id="cabinet" aria-label="Puffin Post">
+    <div id="display">
+      <canvas id="game" width="256" height="432" role="img" aria-label="Puffin Post flight" aria-describedby="instructions">
+        Puffin Post requires a browser with HTML5 canvas support.
+      </canvas>
+      <button id="action" type="button">Click or Tap to Start</button>
+      <button id="pause" type="button" aria-label="Pause" title="Pause (P)" hidden>Pause</button>
+      <button id="sound" type="button" aria-label="Mute sound" title="Mute sound (M)">Mute sound</button>
+    </div>
+    <p id="instructions" class="sr">Press Space, click or tap to flap. Fly between the pipes and above the pier. Clear a gap for one point. Pick up optional letters for a star trail. Use M for sound and P to pause.</p>
+    <p id="status" class="sr" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
