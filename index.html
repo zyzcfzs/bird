@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#18375b">
+  <meta name="description" content="Pick a puffin and weave through the pipes above a pixel-art harbor.">
+  <title>Puffin Dash</title>
+  <link rel="icon" href="./icon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="./icon-180.png" sizes="180x180">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./art.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <canvas id="coast" aria-hidden="true"></canvas>
+  <main id="cabinet" aria-label="Puffin Dash">
+    <div id="display">
+      <canvas id="game" width="256" height="432" role="img" aria-label="Puffin Dash flight" aria-describedby="instructions">
+        Puffin Dash requires a browser with HTML5 canvas support.
+      </canvas>
+      <button id="prev" type="button" aria-label="Previous skin" title="Previous skin (Left)">Previous skin</button>
+      <button id="next" type="button" aria-label="Next skin" title="Next skin (Right)">Next skin</button>
+      <button id="action" type="button">Click or Tap to Start</button>
+      <button id="pause" type="button" aria-label="Pause" title="Pause (P)" hidden>Pause</button>
+      <button id="sound" type="button" aria-label="Mute sound" title="Mute sound (M)">Mute sound</button>
+    </div>
+    <p id="instructions" class="sr">Press Space, click or tap to flap. Fly between the pipes and above the pier. Clear a gap for one point. Use the left and right arrows to choose a skin before or after a flight. Use M for sound and P to pause.</p>
+    <p id="status" class="sr" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
